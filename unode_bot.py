@@ -1206,6 +1206,7 @@ def build_caption(credited_line: str) -> str:
     hook  = _HOOK_BAG.draw()
     cta   = _CTA_BAG.draw()
     return (
+        f"<b>USDC NODE JUST CREDITED A USER 💰</b>\n\n"
         f"{alert}\n\n"
         f"<b>{credited_line}</b>\n\n"
         f"<blockquote>{hook}</blockquote>\n\n"
