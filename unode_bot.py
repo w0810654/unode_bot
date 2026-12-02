@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-USDC Node LTD bot (1usdcnode.com)
+USDC Node LTD bot (ucnode.com)
 """
 
 import asyncio
@@ -1160,16 +1160,16 @@ CAPTION_HOOKS = [
 ]
 
 CAPTION_CTAS = [
-    "Go to <a href='https://1usdcnode.com'>1usdcnode.com</a> and get started today.",
-    "Start earning now 👉 <a href='https://1usdcnode.com'>1usdcnode.com</a>",
-    "Join thousands cashing out 👉 <a href='https://1usdcnode.com'>1usdcnode.com</a>",
-    "Claim your spot today 👉 <a href='https://1usdcnode.com'>1usdcnode.com</a>",
-    "Don't miss out — visit <a href='https://1usdcnode.com'>1usdcnode.com</a> now.",
-    "Get started in minutes 👉 <a href='https://1usdcnode.com'>1usdcnode.com</a>",
-    "Your journey starts here 👉 <a href='https://1usdcnode.com'>1usdcnode.com</a>",
-    "Take the first step 👉 <a href='https://1usdcnode.com'>1usdcnode.com</a>",
-    "Sign up free today 👉 <a href='https://1usdcnode.com'>1usdcnode.com</a>",
-    "Be the next success story 👉 <a href='https://1usdcnode.com'>1usdcnode.com</a>",
+    "Go to <a href='https://ucnode.com'>ucnode.com</a> and get started today.",
+    "Start earning now 👉 <a href='https://ucnode.com'>ucnode.com</a>",
+    "Join thousands cashing out 👉 <a href='https://ucnode.com'>ucnode.com</a>",
+    "Claim your spot today 👉 <a href='https://ucnode.com'>ucnode.com</a>",
+    "Don't miss out — visit <a href='https://ucnode.com'>ucnode.com</a> now.",
+    "Get started in minutes 👉 <a href='https://ucnode.com'>ucnode.com</a>",
+    "Your journey starts here 👉 <a href='https://ucnode.com'>ucnode.com</a>",
+    "Take the first step 👉 <a href='https://ucnode.com'>ucnode.com</a>",
+    "Sign up free today 👉 <a href='https://ucnode.com'>ucnode.com</a>",
+    "Be the next success story 👉 <a href='https://ucnode.com'>ucnode.com</a>",
 ]
 
 
