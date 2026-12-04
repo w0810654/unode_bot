@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-USDC Node LTD bot (ucnode.com)
+UD Node LTD bot (udnode.com)
 """
 
 import asyncio
@@ -1160,16 +1160,16 @@ CAPTION_HOOKS = [
 ]
 
 CAPTION_CTAS = [
-    "Go to <a href='https://ucnode.com'>ucnode.com</a> and get started today.",
-    "Start earning now 👉 <a href='https://ucnode.com'>ucnode.com</a>",
-    "Join thousands cashing out 👉 <a href='https://ucnode.com'>ucnode.com</a>",
-    "Claim your spot today 👉 <a href='https://ucnode.com'>ucnode.com</a>",
-    "Don't miss out — visit <a href='https://ucnode.com'>ucnode.com</a> now.",
-    "Get started in minutes 👉 <a href='https://ucnode.com'>ucnode.com</a>",
-    "Your journey starts here 👉 <a href='https://ucnode.com'>ucnode.com</a>",
-    "Take the first step 👉 <a href='https://ucnode.com'>ucnode.com</a>",
-    "Sign up free today 👉 <a href='https://ucnode.com'>ucnode.com</a>",
-    "Be the next success story 👉 <a href='https://ucnode.com'>ucnode.com</a>",
+    "Go to <a href='https://udnode.com'>udnode.com</a> and get started today.",
+    "Start earning now 👉 <a href='https://udnode.com'>udnode.com</a>",
+    "Join thousands cashing out 👉 <a href='https://udnode.com'>udnode.com</a>",
+    "Claim your spot today 👉 <a href='https://udnode.com'>udnode.com</a>",
+    "Don't miss out — visit <a href='https://udnode.com'>udnode.com</a> now.",
+    "Get started in minutes 👉 <a href='https://udnode.com'>udnode.com</a>",
+    "Your journey starts here 👉 <a href='https://udnode.com'>udnode.com</a>",
+    "Take the first step 👉 <a href='https://udnode.com'>udnode.com</a>",
+    "Sign up free today 👉 <a href='https://udnode.com'>udnode.com</a>",
+    "Be the next success story 👉 <a href='https://udnode.com'>udnode.com</a>",
 ]
 
 
@@ -1250,17 +1250,18 @@ def tpl_usdcnode(amount: int, tx: datetime, bank_name: str,
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Transaction Details - USDC Node</title>
+    <title>Transaction Details - UD Node</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Signika+Negative:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <meta name="theme-color" content="#2563eb">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <script>
         tailwind.config = {{
             theme: {{
                 extend: {{
                     fontFamily: {{
-                        sans: ['Signika Negative', 'sans-serif'],
+                        sans: ['Inter', 'sans-serif'],
                     }},
                     colors: {{
                         primary: {{
@@ -1273,12 +1274,74 @@ def tpl_usdcnode(amount: int, tx: datetime, bank_name: str,
         }}
     </script>
     <style>
+        :root {{
+            --ud-blue-500: #3b82f6;
+            --ud-blue-600: #2563eb;
+            --ud-blue-700: #1d4ed8;
+            --ud-ink: #0f172a;
+            --ud-line: rgba(37, 99, 235, 0.09);
+        }}
+        * {{ font-family: 'Inter', ui-sans-serif, system-ui, sans-serif; }}
+        html {{ font-size: 90%; -webkit-text-size-adjust: 100%; text-size-adjust: 100%;
+               -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; }}
         body {{
-            font-family: 'Signika Negative', sans-serif;
+            font-family: 'Inter', sans-serif;
             padding-bottom: 70px;
             background: linear-gradient(180deg, #f8fafc 0%, #eff6ff 100%);
             min-height: 100vh;
+            color: #1e293b;
+            font-feature-settings: 'cv11', 'ss01';
         }}
+        .font-bold, .font-semibold, .font-extrabold, .font-mono {{ font-variant-numeric: tabular-nums; }}
+        .font-mono {{ font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace !important; }}
+
+        body::before {{
+            content: '';
+            position: fixed;
+            inset: 0;
+            z-index: -1;
+            pointer-events: none;
+            background-image:
+                linear-gradient(rgba(37, 99, 235, 0.045) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(37, 99, 235, 0.045) 1px, transparent 1px);
+            background-size: 28px 28px;
+            -webkit-mask-image: linear-gradient(180deg, #000 0%, transparent 70%);
+                    mask-image: linear-gradient(180deg, #000 0%, transparent 70%);
+        }}
+
+        header.sticky {{
+            background: rgba(255, 255, 255, 0.78) !important;
+            -webkit-backdrop-filter: blur(16px) saturate(180%);
+                    backdrop-filter: blur(16px) saturate(180%);
+            border-bottom-color: var(--ud-line) !important;
+            box-shadow: 0 1px 0 rgba(255, 255, 255, 0.6) inset, 0 10px 30px -18px rgba(15, 23, 42, 0.18) !important;
+        }}
+        .ud-brand {{
+            font-family: 'Space Grotesk', 'Inter', sans-serif;
+            letter-spacing: -0.03em;
+            background: linear-gradient(90deg, var(--ud-ink) 0%, var(--ud-blue-700) 100%);
+            -webkit-background-clip: text;
+                    background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }}
+        .ud-logo {{ filter: drop-shadow(0 4px 10px rgba(37, 99, 235, 0.35)); }}
+
+        .bg-white.rounded-xl:not(header):not(nav):not(button):not(input),
+        .bg-white.rounded-2xl,
+        .bg-white.rounded-3xl {{
+            border-color: var(--ud-line);
+            box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 12px 32px -20px rgba(15, 23, 42, 0.16);
+        }}
+        .bg-white.rounded-2xl, .bg-white.rounded-3xl {{ border-width: 1px; border-style: solid; }}
+
+        nav.fixed.bottom-0 {{
+            background: rgba(255, 255, 255, 0.82) !important;
+            -webkit-backdrop-filter: blur(18px) saturate(180%);
+                    backdrop-filter: blur(18px) saturate(180%);
+            border-top-color: var(--ud-line) !important;
+            box-shadow: 0 -12px 32px -20px rgba(15, 23, 42, 0.25) !important;
+        }}
+
         .blur-num {{ filter: blur(4px); display: inline-block; white-space: nowrap; user-select: none; }}
     </style>
 </head>
@@ -1287,8 +1350,8 @@ def tpl_usdcnode(amount: int, tx: datetime, bank_name: str,
         <div class="px-4 py-3">
             <div class="flex items-center justify-between">
                 <a href="#" class="flex items-center gap-2">
-                    <img src="data:image/png;base64,{USDC_NODE_LOGO_B64}" alt="USDC Node" class="w-8 h-8">
-                    <span class="text-lg font-bold text-gray-800">USDC Node</span>
+                    <img src="data:image/png;base64,{USDC_NODE_LOGO_B64}" alt="" class="w-8 h-8 ud-logo">
+                    <span class="text-lg font-bold text-gray-800 ud-brand">UD Node</span>
                 </a>
                 <div class="flex items-center gap-2">
                     <a href="#" class="w-9 h-9 bg-gray-50 rounded-xl flex items-center justify-center">
