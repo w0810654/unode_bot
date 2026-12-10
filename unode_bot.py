@@ -1582,7 +1582,7 @@ html.dark {{ --ud-mint-text: #45d6a0; }}
             <div class="ud-tx-top">
                 <span class="ud-tx-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0 0 4h14a2 2 0 0 1 2 2v3h-4a2 2 0 0 0 0 4h4v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5"/></svg></span>
                 <span class="ud-tx-kind">Withdrawal</span>
-                <span class="ud-tx-status bg-green-100 text-green-700">DEMO</span>
+                <span class="ud-tx-status bg-green-100 text-green-700">Approved</span>
             </div>
             <p class="ud-tx-amount text-red-600">-${usd_str}</p>
         </section>
